@@ -368,7 +368,7 @@
     const platformPct = isFinite(state.charges.platform) ? state.charges.platform : 0;
     const taxAmount = roomSubtotal * (taxPct / 100);
     const platformBase = roomSubtotal + taxAmount;
-    const platformAmount = platformBase * (platformPct / 100);
+    const platformAmount = roomSubtotal * (platformPct / 100);
     const finalTotal = roomSubtotal + taxAmount + platformAmount;
     const guests = state.stay.guests || 0;
     const perPerson = guests > 0 ? finalTotal / guests : 0;
